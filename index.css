@@ -1,0 +1,388 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color:  #FFF8E7;
+}
+
+header {
+    width: 100%;
+    height: 720px; 
+    background-image: url('im1.png'); 
+     
+    background-position: center;     
+    background-repeat: no-repeat;  
+    background-size: cover;  
+    overflow: hidden; 
+   
+    transition: background-image 1s ease; 
+}
+
+#nav{
+    
+    position:fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100px;
+    background-color: rgba(255, 255, 255, 0.3); /* blanc transparent */
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: space-between; 
+     z-index: 1000; 
+}
+
+#nav img{
+   width:100%;
+   height:100%;
+
+}
+
+#nav1{
+    width:200px;
+}
+
+
+#nav2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+  
+    align-items: center;
+    padding:0 20px;
+    
+}
+
+#nav2 a{
+    color:rgb(14, 14, 14);
+    text-decoration: none;
+    font-weight: bold;
+    font-size:22px;
+}
+
+#nav2 a:hover{
+    font-size: 26px;
+    text-decoration: underline;
+    font-weight: bold;
+    color:rgb(236, 163, 28);
+
+
+}
+
+
+
+/*---------------------------------------affiche*/
+
+
+#affiche{
+    margin-top:70px;
+    display:flex;
+    gap:30px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#affiche div{
+   
+    border: 5px solid white;
+    border-radius: 15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  
+}
+
+#affiche div:hover {
+    transform: translateY(-10px) scale(1.05); 
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+/*affiche 1*/
+#affiche1{
+    border: 1px solid white;
+    background-color:rgb(213, 213, 178) ;
+    height:450px;
+    width:300px;
+
+  
+}
+
+#affiche1 p{
+    font-size: 25px;
+    color: rgb(41, 44, 43);
+    text-align: justify; 
+    padding-left:8px;  
+   
+}
+
+
+
+/*affiche 2*/
+#affiche2{
+    height:450px;
+    width:500px;
+}
+
+#affiche2 img{
+    height:100%;
+    width:100%;
+}
+
+
+/*affiche3*/
+
+#affiche3{
+    height:450px;
+    width:400px;
+}
+#affiche3 img{
+    height:100%;
+    width:100%;
+}
+
+
+
+/*-------------------slogan*/
+#slogan{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top:150px;
+    
+}
+
+#slogan2{
+    font-size: 50px;
+    color:black;
+    
+}
+
+
+#slogan1{
+    font-size: 35px;
+    color:rgb(71, 90, 79);
+}
+
+
+#slogan p {
+    margin: 0;   
+    padding: 0; 
+}
+
+
+
+
+
+/*---------------------gateau*/
+
+#gateau{
+    display: flex;
+    flex-direction: row;
+    width:100%;
+    gap:40px;
+    margin-top: 120px;
+}
+
+#g1,#g2,#g3{
+    height:450px;
+    
+}
+#g1,#g3{
+    opacity:0 ;
+    transition: opacity 1s ease;
+}
+
+#g1{
+    width:35%;
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left:40px;
+
+}
+
+
+
+
+
+
+
+
+#g2{
+    width: 30%;
+}
+#g3{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right:40px;
+}
+
+#g2 img{
+    border:5px solid rgb(192, 137, 137);
+    border-radius: 15px;
+    width: 100%;
+    height:100%;
+    transition:transform 1s ease ;
+}
+
+#g2 img:hover{
+    transform: translateY(-10px) scale(1.05); 
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
+
+#g1 h2,#g3 h2{
+    font-size: 25px;
+    color:gray;
+     text-decoration: underline;
+}
+
+#g1 h3,#g3 h3{
+    font-size: 17px;
+    color:gray;
+}
+
+
+
+
+
+/* ----------------produit*/
+
+#produit{
+    margin-top:250px;
+    display: flex;
+    margin-right: 20px;
+    margin-left:20px;
+  
+
+    gap:20px;
+
+}
+
+
+#produit img {
+    width: 100%;   display: block;
+    height: 100%;
+   
+}
+
+
+
+#i1 ,#i2 , #i3 , #i4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+
+
+}
+
+#produit h1{
+    font-size: 25px;
+    color:black;
+   
+
+   
+}
+
+#produit div{
+    border: 4px solid rgb(112, 66, 66);
+    border-radius: 8px;
+    transition: transform 1s ease;
+}
+
+#produit div:hover{
+     transform: translateY(-10px) scale(1.05); 
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
+
+
+#produit h1{
+    font-size: 20px;
+    color:rgb(177, 206, 133);
+}
+
+
+
+
+/* --------------------flechet*/
+#flechet{
+    margin-top:25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#flechet button{
+    border:2px solid black;
+    border-radius: 8px;
+}
+
+#flechet img{
+    height: 50px;
+    width:50px;
+}
+
+
+/*avant*/
+
+#avant{
+    
+    margin-top:50px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+
+}
+#avant img{
+   width: 500px; 
+   height: auto; 
+   border:5px solid burlywood;
+   border-radius: 8px;
+   transition: transform 1s ease;
+    
+}
+#avant img:hover{
+    transform: translateY(-10px) scale(1.05); 
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+
+}
+
+
+
+
+
+/*-----------------footer*/
+#kamalna{
+     margin-top:60px;
+}
+#foot{
+   
+    display: flex;
+    gap:60px;
+    align-items: center;
+    justify-content: center;
+}
+#foot a{
+    height:80px;
+    width: 80px;
+}
+#foot img{
+    height: 100%;
+    width: 100%;
+    border: 3px solid burlywood;
+    border-radius: 8px;
+}
